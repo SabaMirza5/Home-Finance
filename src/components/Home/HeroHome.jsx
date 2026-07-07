@@ -6,10 +6,9 @@ export default function HeroHome() {
   return (
     <section className="relative  ">
       {/* Background */}
-      <div className="relative h-screen bg-cover bg-center bg-[url('/heroimg.png')]">
-        <div className="absolute inset-0 " />
+      <div className="relative h-[640px] bg-cover bg-center bg-[url('/heroimg.png')]">
 
-        <div className="relative z-10 w-[90%]  mx-auto  lg:pt-96 xl:pt-52 pt-60">
+        <div className="relative z-10 w-[90%]  mx-auto  lg:pt-40 xl:pt-52 pt-60">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -26,14 +25,14 @@ export default function HeroHome() {
             <h1 className="mt-6 md:text-4xl text-2xl lg:text-6xl font-bold text-white ">
               Alles over hypotheken: <br />
               <span className="font-medium">
-                berekenen, vergelijken en advies
+                berekenen, vergelijken <br  className="md:block hidden"/> en advies
               </span>
             </h1>
           </motion.div>
         </div>
 
         {/* Bottom Cards */}
-        <div className="absolute lg:-bottom-28   -bottom-96 left-0 right-0">
+        <div className=" pt-[90px]">
           <div className="w-[90%] mx-auto grid  lg:grid-cols-2  ">
             <motion.div
               whileHover={{ y: -8 }}

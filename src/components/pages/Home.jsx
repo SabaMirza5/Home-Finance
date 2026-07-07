@@ -26,7 +26,8 @@ function Home() {
       <NewsletterSection/>
       <FeaturesBarExp2/>
       <NewsSliderSec/>
-      <NewsletterSecFooter/>
+      
+      {/* <NewsletterSecFooter/> */}
       
 
 

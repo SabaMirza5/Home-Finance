@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 export default function NewsletterSecFooter() {
   return (
-    <section className=" bg-white  md:my-20 my-10  ">
+    <section className="   relative z-20 translate-y-20   ">
       <div className="max-w-7xl mx-auto px-5">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -12,10 +12,10 @@ export default function NewsletterSecFooter() {
           viewport={{ once: true }}
           className="relative overflow-hidden rounded-2xl border border-gray-200 bg-primary"
         >
-          <div className="grid lg:grid-cols-2  items-center">
+          <div className="flex items-center md:flex-row flex-col">
 
             {/* LEFT CONTENT */}
-            <div className="md:p-8 p-4 2xl:p-12">
+            <div className="md:p-12 p-4 2xl:p-12 md:w-[60%]  w-full">
 
               <span className="inline-flex rounded-full bg-[#EEF6FF] px-4 py-2 text-xs font-semibold text-[#124981]">
                 Meld je aan voor de nieuwsbrief
@@ -47,7 +47,7 @@ export default function NewsletterSecFooter() {
             </div>
 
             {/* RIGHT IMAGE */}
-            <div className="flex justify-center lg:justify-end self-end">
+            <div className="flex justify-center lg:justify-end self-end md:w-[40%] w-full" >
               <img
                 src="./newsletter.png"
                 alt="Newsletter"

@@ -30,7 +30,7 @@ export default function FaqSection() {
   const [active, setActive] = useState(0);
 
   return (
-    <section className="py-20 bg-white">
+    <section className="2xl:py-36 py-20 bg-white">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -41,18 +41,18 @@ export default function FaqSection() {
         <div className="bg-[#FFF6F2] overflow-x-hidden md:rounded-bl-[120px] rounded-2xl overflow-hidden">
           <div className="grid lg:grid-cols-2 items-center">
             {/* Left */}
-            <div className="p-5 lg:p-14">
-              <span className="text-xs font-semibold uppercase tracking-wider text-[#4E8BCB] bg-blue-100 px-3 py-1 rounded-full">
+            <div className="md:py-20 py-5  md:px-24 px-5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-primary bg-blue-100 px-3 py-1 rounded-full">
                 FAQ
               </span>
 
-              <h2 className="md:text-4xl text-2xl font-bold text-[#0D3B79] mt-5 leading-tight">
+              <h2 className="md:text-4xl text-2xl font-bold text-[#0D3B79] mt-2 leading-tight">
                 Veelgestelde vragen
                 <br />
                 over hypotheken
               </h2>
 
-              <div className="mt-10 space-y-2">
+              <div className="mt-3 space-y-2">
                 {faqs.map((item, index) => (
                   <div
                     key={index}

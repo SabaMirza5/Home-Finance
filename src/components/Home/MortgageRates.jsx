@@ -11,7 +11,7 @@ const rates = [
 ];
 export default function MortgageRates() {
   return (
-    <section className="bg-white py-20">
+    <section className="bg-white 2xl:py-32 py-20">
       <div className="max-w-7xl mx-auto px-5 grid lg:grid-cols-[340px_1fr] gap-10 items-start">
         <motion.div
           initial={{ opacity: 0, x: -40 }}
@@ -62,7 +62,7 @@ Meer dan 50 aanbieders               </span>
               </motion.div>
             ))}
           </div>
-          <div className="flex items-center mt-8 gap-2">
+          <div className="flex items-center text-center justify-center mt-8 gap-2">
  <p className="text-center text-sm">
             Benieuwd naar alle hypotheekrentes?{" "}  &nbsp;
             <a href="#" className="font-semibold text-[#0F4A8A]">

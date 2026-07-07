@@ -52,15 +52,19 @@ export default function Navbar() {
         className="fixed top-0 left-0 w-full z-50"
       >
         <motion.div
-          animate={{
-            backgroundColor: scrolled
-              ? "rgba(33,30,27,.96)"
-              : "rgba(33,30,27,.70)",
-            backdropFilter: "blur(18px)",
-          }}
-          className="border-b border-white/10"
+          
+            animate={{
+    backgroundColor: scrolled
+      ? "rgba(0, 0, 0, 0.95)"
+      : "transparent",        
+    backdropFilter: scrolled ? "blur(18px)" : "blur(0px)",
+  }}
+  transition={{ duration: 0.3, ease: "easeInOut" }}
+
+          className=""
         >
-          <div className="max-w-7xl mx-auto h-20 px-5 flex items-center justify-between">
+          <div className="w-[90%] mx-auto h-20 2xl:px-5 flex items-center justify-between">
+           <div className="flex items-center justify-center 2xl:gap-6 gap-0" >
             <motion.div
               whileHover={{ scale: 1.05 }}
               className=" cursor-pointer"
@@ -80,7 +84,7 @@ export default function Navbar() {
                       opacity: 0,
                       y: -20,
                     }}
-                    className="hidden lg:flex items-center 2xl:gap-10 gap-2"
+                    className="hidden lg:flex items-center 2xl:gap-6 lg:gap-6 gap-1"
                   >
                     {navItems.map((item) => (
                       <motion.a
@@ -149,7 +153,7 @@ export default function Navbar() {
                 )}
               </AnimatePresence>
             </LayoutGroup>
-
+</div>
             <div className="flex items-center xl:gap-6 gap-2 ">
               <div className="hidden lg:flex items-center  xl:gap-6 gap-2">
                 {!searchOpen && (

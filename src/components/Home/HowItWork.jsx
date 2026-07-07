@@ -19,12 +19,12 @@ const features = [
 
 export default function HowItWork() {
   return (
-    <div className=" w-[90%] mx-auto py-8">
+    <div className=" w-[90%] 2xl:max-w-7xl mx-auto 2xl:pb-32 pb-12">
       <motion.div whileHover={{ y: -8 }} className=" ">
         <h2 className=" md:text-3xl text-2xl font-semibold  text-primary ">
           Wat is een hypotheek <br /> en hoe werkt het?
         </h2>
-        <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-10 font-normal md:text-base text-sm text-[#131A20] mt-5">
+        <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-10 font-normal md:text-base text-sm text-[#131A20] mt-5 leading-[180%]">
           <p className="">
             Een hypotheek is een essentiële financieringsvorm, oftewel een
             geldlening, die u afsluit bij een bank of andere financiële

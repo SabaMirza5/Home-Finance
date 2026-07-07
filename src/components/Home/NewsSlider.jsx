@@ -84,7 +84,7 @@ export default function NewsSlider() {
   };
 
   return (
-    <section className="py-20 overflow-hidden bg-white">
+    <section className=" overflow-hidden bg-white">
       <div className="max-w-7xl mx-auto px-5">
         <div className="flex items-center justify-between mb-12 md:flex-row flex-col md:gap-0 gap-5">
           <div>
@@ -92,7 +92,7 @@ export default function NewsSlider() {
               Hypotheek nieuws
             </span>
 
-            <h2 className="mt-5 md:text-3xl text-lg font-semibold text-primary leading-tight">
+            <h2 className="mt-3 md:text-3xl text-lg font-semibold text-primary leading-tight">
               Het <span className="font-bold">laatste nieuws</span>
               van hypotheek experts
             </h2>
@@ -131,7 +131,7 @@ export default function NewsSlider() {
         <motion.div
           ref={sliderRef}
           style={{ x }}
-          className="flex gap-6 w-max px-5"
+          className="flex md:gap-6 gap-3 w-max px-5"
         >
           {cards.map((item, index) => (
             <motion.div
@@ -144,7 +144,7 @@ export default function NewsSlider() {
                   duration: 0.25,
                 },
               }}
-              className="w-[360px] rounded-3xl bg-[#EEF2F7] p-8 flex-shrink-0 shadow-sm cursor-pointer"
+              className="md:w-[440px]  w-[300px] rounded-3xl bg-[#EEF2F7] md:p-12 p-5 flex-shrink-0 shadow-sm cursor-pointer"
             >
               {/* TOP */}
 
@@ -183,7 +183,7 @@ export default function NewsSlider() {
 
       {/* Bottom Button */}
 
-      <div className="max-w-7xl mx-auto px-5">
+      <div className="max-w-7xl mx-auto px-5 ">
         <motion.button
           whileHover={{
             scale: 1.04,
@@ -191,7 +191,7 @@ export default function NewsSlider() {
           whileTap={{
             scale: 0.96,
           }}
-          className="mt-14 rounded-full bg-[#FF6614] hover:bg-orange-600 transition md:px-8 px-4 py-4 text-white font-semibold shadow-lg md:text-base text-sm"
+          className="md:mt-12 mt-5 rounded-full bg-[#FF6614] hover:bg-orange-600 transition md:px-8 px-4 py-4 text-white font-semibold shadow-lg md:text-base text-sm"
         >
           Lees al het hypotheek nieuws →
         </motion.button>
@@ -199,7 +199,7 @@ export default function NewsSlider() {
 
 
 
-      <div className="md:mt-20 mt-10 flex items-center justify-center md:mx-0 mx-5">
+      <div className="2xl:mt-28 mt-12 flex items-center justify-center md:mx-0 mx-5">
         <img src="./finance.png" alt="" />
       </div>
     </section>

@@ -19,7 +19,7 @@ const popularLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#ECF0F5] pt-20 pb-8  ">
+    <footer className="bg-[#ECF0F5]  pt-36 pb-8  ">
       <div className="max-w-7xl mx-auto px-6">
 
         {/* Top Section */}
