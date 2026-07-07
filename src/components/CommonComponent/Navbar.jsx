@@ -84,7 +84,7 @@ export default function Navbar() {
                       opacity: 0,
                       y: -20,
                     }}
-                    className="hidden lg:flex items-center 2xl:gap-6 lg:gap-6 gap-1"
+                    className="hidden lg:flex items-center 2xl:gap-6 lg:gap-6 gap-1 md:ml-4 ml-0"
                   >
                     {navItems.map((item) => (
                       <motion.a
