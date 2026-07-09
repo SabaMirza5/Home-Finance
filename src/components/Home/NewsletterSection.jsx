@@ -4,18 +4,10 @@ export default function NewsletterSection() {
   return (
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-5">
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7 }}
-          viewport={{ once: true }}
-          className="relative overflow-hidden rounded-2xl border border-gray-200 bg-white"
-        >
+        <div className="relative overflow-hidden rounded-2xl border border-gray-200 bg-white">
           <div className="grid lg:grid-cols-2  items-center">
-
             {/* LEFT CONTENT */}
             <div className="md:p-8 p-4 2xl:p-12">
-
               <span className="inline-flex rounded-full bg-[#EEF6FF] px-4 py-2 text-xs font-semibold text-[#124981]">
                 Meld je aan voor de nieuwsbrief
               </span>
@@ -27,8 +19,8 @@ export default function NewsletterSection() {
               </h2>
 
               <p className="mt-5 text-gray-600 md:leading-7 max-w-lg md:text-base text-sm">
-                Houd de ontwikkelingen rondom rentes, hypotheken,
-                sparen of lenen in de gaten met onze overzichtelijke updates.
+                Houd de ontwikkelingen rondom rentes, hypotheken, sparen of
+                lenen in de gaten met onze overzichtelijke updates.
               </p>
 
               <div className="mt-8 flex  flex-row ">
@@ -39,10 +31,9 @@ export default function NewsletterSection() {
                 />
 
                 <button className="md:h-14 h-12 md:text-base text-[10px] rounded-r-lg bg-[#FF6B18] md:px-8 px-2 font-semibold text-white hover:bg-orange-600 transition">
-                  Meld je aan 
+                  Meld je aan
                 </button>
               </div>
-
             </div>
 
             {/* RIGHT IMAGE */}
@@ -53,9 +44,8 @@ export default function NewsletterSection() {
                 className="h-full object-contain"
               />
             </div>
-
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

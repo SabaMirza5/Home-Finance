@@ -117,14 +117,11 @@ export default function Klantenbeoordelen() {
                 </div>
               </div>
             </div>
-            <div className="relative">
-              {/* Left Fade */}
+            <div className="relative">       
               <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-24 bg-gradient-to-r from-white to-transparent" />
-
-              {/* Right Fade */}
+           
               <div className="pointer-events-none absolute right-0 top-0 z-20 h-full w-24 bg-gradient-to-l from-white to-transparent" />
-
-              {/* Slider */}
+           
               <motion.div
                 ref={sliderRef}
                 style={{ x }}
@@ -162,7 +159,7 @@ export default function Klantenbeoordelen() {
                       {item.description}
                     </p>
 
-                    {/* BUTTON */}
+                    
                     <button className="mt-8 text-[#131A20] hover:text-orange-500 text-base font-bold transition flex items-center gap-2">
                       Lees verder
                       <span className="text-lg">→</span>

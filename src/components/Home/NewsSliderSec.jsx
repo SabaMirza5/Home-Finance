@@ -1,4 +1,3 @@
-
 import React, { useRef, useState } from "react";
 import { motion, useAnimationFrame, useMotionValue } from "framer-motion";
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
@@ -14,23 +13,22 @@ const news = [
   {
     id: 2,
     category: "Hypotheek update",
-    title:
-      "Hypotheek betalen met Amex: kan het en hoe werkt het?",
-   image: "./card.png",
+    title: "Hypotheek betalen met Amex: kan het en hoe werkt het?",
+    image: "./card.png",
   },
   {
     id: 3,
     category: "Hypotheek update",
     title:
       "Frankrijk hypotheek ING: zo regel je financiering voor Frans vastgoed",
-  image: "./card.png",
+    image: "./card.png",
   },
   {
     id: 4,
     category: "Hypotheek update",
     title:
       "Hypotheek voor Frankrijk: complete gids voor uw buitenlandse woning",
-     image: "./card.png",
+    image: "./card.png",
   },
 ];
 
@@ -74,9 +72,7 @@ export default function NewsSliderSec() {
   return (
     <section className="py-20 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-5">
-
         <div className="flex md:flex-row flex-col items-center justify-between gap-6 mb-12">
-
           <div>
             <span className="inline-flex px-4 py-2 rounded-full bg-blue-100 text-blue-700 text-xs font-medium">
               Hypotheek updates
@@ -88,7 +84,6 @@ export default function NewsSliderSec() {
           </div>
 
           <div className="flex gap-3">
-
             <button
               onClick={handlePrev}
               className="w-12 h-12 rounded-xl border border-gray-300 flex items-center justify-center hover:bg-gray-100 transition"
@@ -102,18 +97,13 @@ export default function NewsSliderSec() {
             >
               <FaArrowRight />
             </button>
-
           </div>
-
         </div>
-
-
-              </div>
+      </div>
 
       {/* ================= Slider ================= */}
 
       <div className="relative">
-
         {/* Left Fade */}
         <div className="pointer-events-none absolute left-0 top-0 z-20 h-full w-24 bg-gradient-to-r from-white to-transparent" />
 
@@ -151,7 +141,6 @@ export default function NewsSliderSec() {
               {/* Content */}
 
               <div className="p-5">
-
                 <p className="text-[12px] text-gray-400 font-medium uppercase tracking-wide">
                   {item.category}
                 </p>
@@ -160,43 +149,24 @@ export default function NewsSliderSec() {
                   {item.title}
                 </h3>
 
-               
-
-
-                 <button className="mt-5 rounded-full bg-[#FF6614]  font-semibold hover:bg-orange-600 transition   md:px-6 px-3 py-3 text-white md:text-base text-xs">
-              Lees verder →
-              </button>
-
+                <button className="mt-5 rounded-full bg-[#FF6614]  font-semibold hover:bg-orange-600 transition   md:px-6 px-3 py-3 text-white md:text-base text-xs">
+                  Lees verder →
+                </button>
               </div>
-
             </motion.div>
           ))}
         </motion.div>
-
       </div>
-
-            {/* Bottom Button */}
 
       <div className="max-w-7xl mx-auto px-5">
-        <motion.button
-          whileHover={{ scale: 1.04 }}
-          whileTap={{ scale: 0.96 }}
-          className="mt-14 rounded-full bg-[#FF6614] hover:bg-orange-600 transition px-8 py-4 text-white font-semibold shadow-lg"
-        >
+        <button className="mt-14 rounded-full bg-[#FF6614] hover:bg-orange-600 transition px-8 py-4 text-white font-semibold shadow-lg">
           Lees al het hypotheek nieuws →
-        </motion.button>
+        </button>
       </div>
-
-      {/* Bottom Image */}
 
       <div className="mt-20 flex justify-center px-5">
-        <img
-          src="./finance.png"
-          alt="Finance"
-          className="max-w-full h-auto"
-        />
+        <img src="./finance.png" alt="Finance" className="max-w-full h-auto" />
       </div>
-
     </section>
   );
 }

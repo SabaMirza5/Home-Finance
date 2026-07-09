@@ -20,7 +20,7 @@ const features = [
 export default function HowItWork() {
   return (
     <div className=" w-[90%] 2xl:max-w-7xl mx-auto 2xl:pb-32 pb-12">
-      <motion.div whileHover={{ y: -8 }} className=" ">
+      <div className=" ">
         <h2 className=" md:text-3xl text-2xl font-semibold  text-primary ">
           Wat is een hypotheek <br /> en hoe werkt het?
         </h2>
@@ -60,7 +60,7 @@ export default function HowItWork() {
             besparingen op de totale rentekosten.
           </p>
         </div>
-      </motion.div>
+      </div>
     </div>
   );
 }

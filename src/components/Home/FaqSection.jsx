@@ -4,8 +4,7 @@ import { FiChevronDown, FiChevronUp } from "react-icons/fi";
 
 const faqs = [
   {
-    question:
-      "Wat zijn de laatste hypotheekrente wijzigingen?",
+    question: "Wat zijn de laatste hypotheekrente wijzigingen?",
     answer:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.",
   },
@@ -31,13 +30,7 @@ export default function FaqSection() {
 
   return (
     <section className="2xl:py-36 py-20 bg-white">
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-        className="max-w-7xl mx-auto px-6"
-      >
+      <div className="max-w-7xl mx-auto px-6">
         <div className="bg-[#FFF6F2] overflow-x-hidden md:rounded-bl-[120px] rounded-2xl overflow-hidden">
           <div className="grid lg:grid-cols-2 items-center">
             {/* Left */}
@@ -54,14 +47,9 @@ export default function FaqSection() {
 
               <div className="mt-3 space-y-2">
                 {faqs.map((item, index) => (
-                  <div
-                    key={index}
-                    className="border-b border-[#E7DAD3]"
-                  >
+                  <div key={index} className="border-b border-[#E7DAD3]">
                     <button
-                      onClick={() =>
-                        setActive(active === index ? null : index)
-                      }
+                      onClick={() => setActive(active === index ? null : index)}
                       className="w-full flex justify-between items-center py-5 text-left"
                     >
                       <span className="text-[#1B3B6F] font-medium">
@@ -108,22 +96,16 @@ export default function FaqSection() {
             </div>
 
             {/* Right */}
-            <motion.div
-              initial={{ opacity: 0, x: 60 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.7 }}
-              viewport={{ once: true }}
-              className="flex justify-center lg:justify-end self-end"
-            >
+            <div className="flex justify-center lg:justify-end self-end">
               <img
                 src="./faq.png"
                 alt="FAQ"
                 className="max-h-[520px] object-contain"
               />
-            </motion.div>
+            </div>
           </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

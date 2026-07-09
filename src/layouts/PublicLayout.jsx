@@ -7,7 +7,7 @@ import NewsletterSecFooter from "../components/Home/NewsletterSecFooter";
 export default function PublicLayout({ children }) {
   const [loading, setLoading] = useState(() => {
     const hasLoaded = sessionStorage.getItem("app_loaded");
-    return !hasLoaded; 
+    return !hasLoaded;
   });
 
   useEffect(() => {

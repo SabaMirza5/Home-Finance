@@ -184,17 +184,12 @@ export default function NewsSlider() {
       {/* Bottom Button */}
 
       <div className="max-w-7xl mx-auto px-5 ">
-        <motion.button
-          whileHover={{
-            scale: 1.04,
-          }}
-          whileTap={{
-            scale: 0.96,
-          }}
+        <button
+          
           className="md:mt-12 mt-5 rounded-full bg-[#FF6614] hover:bg-orange-600 transition md:px-8 px-4 py-4 text-white font-semibold shadow-lg md:text-base text-sm"
         >
           Lees al het hypotheek nieuws →
-        </motion.button>
+        </button>
       </div>
 
 

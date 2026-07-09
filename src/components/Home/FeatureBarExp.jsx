@@ -20,7 +20,7 @@ const features = [
 export default function FeatureBarExp() {
   return (
     <div className=" lg:w-[60%] w-[90%] mx-auto py-8">
-      <motion.div whileHover={{ y: -8 }} className=" ">
+      <div className=" ">
         <h2 className=" md:text-3xl text-2xl font-semibold  text-primary ">
           Hoe bereken je jouw maximale hypotheek <br /> en maandlasten?
         </h2>
@@ -65,9 +65,9 @@ export default function FeatureBarExp() {
             een hogere leencapaciteit.
           </p>
         </div>
-      </motion.div>
+      </div>
 
-      <motion.div whileHover={{ y: -8 }} className=" md:mt-20 mt-10">
+      <div className=" md:mt-20 mt-10">
         <h2 className=" md:text-3xl text-2xl font-semibold  text-primary ">
           Welke soorten hypotheken zijn er in Nederland?
         </h2>
@@ -106,43 +106,87 @@ export default function FeatureBarExp() {
             persoonlijke financiële situatie en woonwensen.
           </p>
         </div>
-      </motion.div>
+      </div>
 
       <div className="md:my-20 my-10 flex items-center justify-center md:mx-0 mx-5">
         <img src="./finance.png" alt="" />
       </div>
 
-
-
-
-
-         <motion.div whileHover={{ y: -8 }} className=" md:mt-20 mt-10">
+      <div className=" md:mt-20 mt-10">
         <h2 className=" md:text-3xl text-2xl font-semibold  text-primary ">
           Wat zijn de stappen bij het aanvragen van een hypotheek?
         </h2>
         <div className=" font-normal md:text-base text-xs text-[#131A20] mt-5">
           <p className="">
-          Het aanvragen van een hypotheek is een gestructureerd proces dat uit meerdere cruciale stappen bestaat om de financiering van een woning te realiseren. Allereerst start het proces met een grondige oriëntatie en financiële analyse, waarbij u inzicht krijgt in uw hypotheekmogelijkheden en het maximaal leenbedrag dat past bij uw inkomen en financiële situatie. Vaak wordt dit gedaan in een inventarisatiegesprek met een hypotheekadviseur, die helpt bij het opstellen van een gedegen financieel plan en de keuze van de juiste hypotheekvorm. Na het vinden van de gewenste woning en de acceptatie van uw bod, volgt het tekenen van het voorlopig koopcontract, waarna de daadwerkelijke hypotheekaanvraag officieel van start gaat.
+            Het aanvragen van een hypotheek is een gestructureerd proces dat uit
+            meerdere cruciale stappen bestaat om de financiering van een woning
+            te realiseren. Allereerst start het proces met een
+            grondige oriëntatie en financiële analyse, waarbij u inzicht krijgt
+            in uw hypotheekmogelijkheden en het maximaal leenbedrag dat past bij
+            uw inkomen en financiële situatie. Vaak wordt dit gedaan in
+            een inventarisatiegesprek met een hypotheekadviseur, die helpt bij
+            het opstellen van een gedegen financieel plan en de keuze van de
+            juiste hypotheekvorm. Na het vinden van de gewenste woning en de
+            acceptatie van uw bod, volgt het tekenen van het voorlopig
+            koopcontract, waarna de daadwerkelijke hypotheekaanvraag officieel
+            van start gaat.
             <br /> <br />
-            Deze aanvraag vereist het verzamelen van een uitgebreid pakket aan documenten, waaronder identificatiebewijzen, inkomensbewijzen (zoals salarisstroken en pensioenoverzichten), bankafschriften en een overzicht van uw vaste lasten en eventuele lopende leningen. De uitgebreide documentatie-eisen kunnen het proces vertragen, waardoor een goede voorbereiding cruciaal is. Een verplichte taxatie van de woning is nodig om de marktwaarde vast te stellen, wat de basis vormt voor de lening. De hypotheekverstrekker beoordeelt vervolgens uw kredietwaardigheid. Bij goedkeuring ontvangt u een hypotheekofferte met de voorwaarden, welke u dient te accepteren. De laatste stap is de notariële afhandeling, waarbij de hypotheekakte en leveringsakte bij de notaris worden ondertekend; pas dan gaat de hypotheekbetaling van start en is de woning officieel van u. Dit gehele proces, vanaf het tekenen van het koopcontract tot het rondkrijgen van de hypotheek, is doorgaans binnen 3 tot 4 weken geregeld. Een hypotheekaanvraag kan echter worden afgewezen om diverse redenen, zoals een slechte kredietgeschiedenis, onvoldoende inkomen, lage kredietscore, onvoldoende eigen vermogen of hoge schuldenlast, wat het belang van professionele begeleiding benadrukt.
+            Deze aanvraag vereist het verzamelen van een uitgebreid pakket
+            aan documenten, waaronder identificatiebewijzen, inkomensbewijzen
+            (zoals salarisstroken en pensioenoverzichten), bankafschriften en
+            een overzicht van uw vaste lasten en eventuele lopende leningen. De
+            uitgebreide documentatie-eisen kunnen het proces vertragen, waardoor
+            een goede voorbereiding cruciaal is. Een verplichte taxatie van de
+            woning is nodig om de marktwaarde vast te stellen, wat de basis
+            vormt voor de lening. De hypotheekverstrekker beoordeelt vervolgens
+            uw kredietwaardigheid. Bij goedkeuring ontvangt u een
+            hypotheekofferte met de voorwaarden, welke u dient te accepteren. De
+            laatste stap is de notariële afhandeling, waarbij de hypotheekakte
+            en leveringsakte bij de notaris worden ondertekend; pas dan gaat de
+            hypotheekbetaling van start en is de woning officieel van u. Dit
+            gehele proces, vanaf het tekenen van het koopcontract tot het
+            rondkrijgen van de hypotheek, is doorgaans binnen 3 tot 4 weken
+            geregeld. Een hypotheekaanvraag kan echter worden afgewezen om
+            diverse redenen, zoals een slechte kredietgeschiedenis, onvoldoende
+            inkomen, lage kredietscore, onvoldoende eigen vermogen of hoge
+            schuldenlast, wat het belang van professionele begeleiding
+            benadrukt.
           </p>
         </div>
-      </motion.div>
+      </div>
 
-
-
-      
-         <motion.div whileHover={{ y: -8 }} className=" md:mt-20 mt-10">
+      <div className=" md:mt-20 mt-10">
         <h2 className=" md:text-3xl text-2xl font-semibold  text-primary ">
           Welke rol speelt rente bij jouw hypotheek?
         </h2>
         <div className=" font-normal md:text-base text-xs text-[#131A20] mt-5">
           <p className="">
-       De rente speelt een fundamentele rol bij jouw hypotheek, het bepaalt niet alleen een groot deel van je maandlasten, maar ook de hoogte van de maximale hypotheek die je kunt lenen. Wanneer je een hypotheek afsluit, kies je een rentevaste periode, die kan variëren van 1 tot 30 jaar. Hoe langer deze periode is, hoe meer zekerheid je hebt over je vaste bruto hypotheeklasten, maar doorgaans betaal je hiervoor een iets hoger rentepercentage. Een korte rentevaste periode, met hypotheekrente die kan variëren (hypotheeklasten kunnen daardoor fluctueren), kan initieel weliswaar leiden tot een lagere rente, maar brengt het risico van stijgende maandlasten met zich mee. Voor de berekening van je maximale hypotheek is de gekozen rentevaste periode eveneens bepalend: voor leningen met een rentevastperiode van 10 jaar of langer mag met de werkelijke hypotheekrente worden getoetst, wat vaak resulteert in een hogere maximale hypotheek dan wanneer de hogere fictieve toetsrente van toepassing is. De totale hoeveelheid te betalen rente over de gehele looptijd van de hypotheek is een andere cruciale factor; een langere looptijd resulteert weliswaar in lagere maandlasten, maar ook in aanzienlijk hogere totale rentekosten over de gehele periode. Wist je dat je, bij een gestegen woningwaarde, vaak een lagere hypotheekrente kunt aanvragen bij je geldverstrekker door middel van een recent taxatierapport (maximaal 6 maanden oud), omdat het risico voor de bank afneemt?
-           
+            De rente speelt een fundamentele rol bij jouw hypotheek, het bepaalt
+            niet alleen een groot deel van je maandlasten, maar ook de hoogte
+            van de maximale hypotheek die je kunt lenen. Wanneer je een
+            hypotheek afsluit, kies je een rentevaste periode, die kan variëren
+            van 1 tot 30 jaar. Hoe langer deze periode is, hoe meer zekerheid je
+            hebt over je vaste bruto hypotheeklasten, maar doorgaans betaal je
+            hiervoor een iets hoger rentepercentage. Een korte rentevaste
+            periode, met hypotheekrente die kan variëren (hypotheeklasten kunnen
+            daardoor fluctueren), kan initieel weliswaar leiden tot een lagere
+            rente, maar brengt het risico van stijgende maandlasten met zich
+            mee. Voor de berekening van je maximale hypotheek is de gekozen
+            rentevaste periode eveneens bepalend: voor leningen met een
+            rentevastperiode van 10 jaar of langer mag met de werkelijke
+            hypotheekrente worden getoetst, wat vaak resulteert in een hogere
+            maximale hypotheek dan wanneer de hogere fictieve toetsrente van
+            toepassing is. De totale hoeveelheid te betalen rente over de
+            gehele looptijd van de hypotheek is een andere cruciale factor; een
+            langere looptijd resulteert weliswaar in lagere maandlasten, maar
+            ook in aanzienlijk hogere totale rentekosten over de gehele periode.
+            Wist je dat je, bij een gestegen woningwaarde, vaak een lagere
+            hypotheekrente kunt aanvragen bij je geldverstrekker door middel van
+            een recent taxatierapport (maximaal 6 maanden oud), omdat het risico
+            voor de bank afneemt?
           </p>
         </div>
-      </motion.div>
+      </div>
     </div>
   );
 }
